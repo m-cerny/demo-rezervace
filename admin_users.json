@@ -1,0 +1,12 @@
+{
+    "admins": {
+        "1": {
+            "id": 1,
+            "username": "demouser",
+            "password": "$6$rounds=656000$W7Duqov829JTRd86$0vJu07XUrQeJbvctDD3Yg7PDAh0hWylr.u0gxeER2m8C0t.ZpqwoQdGdQtjkpHAfTwf/h1y9hVwIlXx1tmXDJ1"
+        }
+    },
+    "admin_emails": [
+        "demo-rezervace@redandblack.cz"
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "last_id": 2741,
+    "clients": {
+        "2726": {
+            "reservation_id": 2726,
+            "address": "reg@redandblack.cz",
+            "phone": "12345678",
+            "name": "test",
+            "term_proposed": {
+                "date": "2025/09/25",
+                "start": "10:45",
+                "duration": 75,
+                "procedure": "Procedura 1"
+            },
+            "term_confirmed": null,
+            "secret": 4954
+        }
+    },
+    "calendar": {
+        "busy_days": [],
+        "start_time": {
+            "Po": "07:45",
+            "\u00dat": "10:00",
+            "St": "09:00",
+            "\u010ct": "10:00",
+            "P\u00e1": "08:00",
+            "So": "08:00",
+            "Ne": "15:00"
+        },
+        "end_time": {
+            "Po": "18:00",
+            "\u00dat": "12:15",
+            "St": "18:00",
+            "\u010ct": "16:00",
+            "P\u00e1": "12:00",
+            "So": "15:00",
+            "Ne": "17:00"
+        },
+        "procedures": [
+            {
+                "name": "Procedura 1",
+                "duration": 75,
+                "price": 3000,
+                "description": "ipsum"
+            },
+            {
+                "name": "Procedura 2",
+                "duration": 60,
+                "price": 2600,
+                "description": "lorem ipsum"
+            }
+        ]
+    }
+}
